@@ -1,0 +1,23 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Resources:
+  MeuBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: meu-bucket-lab-emily
+
+  LambdaFunction:
+    Type: AWS::Lambda::Function
+    Properties:
+      FunctionName: LambdaS3Function
+      Handler: process_file.lambda_handler
+      Runtime: python3.9
+      Role: arn:aws:iam::<SEU_ID_AWS>:role/<ROLE_COM_PERMISSOES>
+      Code:
+        S3Bucket: <BUCKET_ONDE_COLOCOU_O_CODIGO>
+        S3Key: functions/process_file.zip
+      Events:
+        S3Event:
+          Type: S3
+          Properties:
+            Bucket: !Ref MeuBucket
+            Events: s3:ObjectCreated:*
