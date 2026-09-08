@@ -1,10 +1,18 @@
-# Lambda + S3 Automation Lab
+# ⚡ Tarefas Automatizadas com AWS Lambda e Amazon S3
 
-## Objetivo
-Automatizar tarefas no AWS S3 usando Lambda Functions, processando arquivos enviados para o bucket e registrando logs.
+<p align="left">
+  <img src="https://img.shields.io/badge/AWS-AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storage-Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-- Aprendi a criar funções Lambda que são disparadas por eventos no S3.
-- Automatizar tarefas reduz tempo de operação manual e melhora eficiência.
-- Entender o fluxo de eventos S3 → Lambda → CloudWatch é fundamental para monitoramento.
-- Uso de templates CloudFormation (opcional) permite replicar a infraestrutura facilmente.
-- A integração entre serviços AWS facilita escalabilidade e alta disponibilidade sem intervenção manual.
+## 📌 Descrição do Laboratório
+
+Desenvolvimento de automação serverless orientada a eventos utilizando **AWS Lambda** e **Amazon S3**. O objetivo da prática é executar scripts automaticamente em resposta a eventos de upload ou alteração de arquivos em buckets de armazenamento.
+
+## 🛠️ Atividades Realizadas
+
+- Criação e configuração de gatilhos de eventos (*Event Triggers*) no Amazon S3.
+- Escrita de funções Serverless em Python (utilizando a biblioteca `boto3`).
+- Processamento automatizado de arquivos em tempo real assim que chegam ao bucket.
+- Definição de permissões e papéis de execução (*IAM Roles*) para acesso seguro aos recursos.
